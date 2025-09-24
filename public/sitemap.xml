@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:56301/</loc>
+    <loc>http://localhost:56485/</loc>
     <lastmod>2025-09-24T12:30:46+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:56301/posts/</loc>
+    <loc>http://localhost:56485/posts/</loc>
     <lastmod>2025-09-24T12:30:46+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:56301/categories/</loc>
+    <loc>http://localhost:56485/categories/</loc>
   </url><url>
-    <loc>http://localhost:56301/tags/</loc>
+    <loc>http://localhost:56485/tags/</loc>
   </url>
 </urlset>
